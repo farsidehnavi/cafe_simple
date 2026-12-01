@@ -41,6 +41,14 @@ body {
   background-color: rgba(54, 38, 28, 0.34);
 }
 
+.Hamburger {
+  padding: 1vh 1.5vw;
+  color: rgb(81, 59, 54);
+  cursor: pointer;
+  height: 4vh;
+  place-self: center;
+}
+
 .Button {
   background-color: rgb(81, 59, 54);
   color: rgb(238, 215, 189);
@@ -67,11 +75,13 @@ body {
   display: flex;
   margin: 0 10vw;
   place-self: center;
+  direction: rtl;
 }
 
 .TextSection {
   display: flex;
   flex-direction: column;
+  direction: ltr;
 }
 
 .MainText {
@@ -99,4 +109,35 @@ body {
 .ButtonsParent {
   display: flex;
   gap: 1rem;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .LeftSection {
+    display: none;
+  }
+
+  .CoffeeImage {
+    width: 100%;
+    max-width: 40vh;
+    height: auto;
+    place-self: center;
+  }
+
+  .MainText {
+    font-size: 4vh;
+    width: 80vw;
+  }
+
+  .SubText {
+    width: 80vw;
+    font-size: large;
+  }
+
+  .MainSection {
+    flex-direction: column;
+    height: 90%;
+    place-content: space-between;
+    padding-top: 1vh;
+    padding-bottom: 8vh;
+  }
 }
