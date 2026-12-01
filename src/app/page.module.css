@@ -1,150 +1,102 @@
-.page {
-  --background: #fafafa;
-  --foreground: #fff;
+body {
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-source-sans), sans-serif;
+  user-select: none;
+}
 
-  --text-primary: #000;
-  --text-secondary: #666;
+.Page {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(238, 215, 189);
+  display: grid;
+  grid-template-rows: 10vh 1fr;
+}
 
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
+.Header {
   display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
+  place-self: center;
+  width: 80vw;
+  place-content: space-between;
 }
 
-.main {
+.LeftSection {
   display: flex;
-  flex: 1;
-  width: 100%;
-  max-width: 800px;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
+  gap: 1vw;
 }
 
-.intro {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+.Logo {
+  height: 10vh;
 }
 
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
-}
-
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
-}
-
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-.ctas {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
-}
-
-.ctas a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
+.MenuItem {
+  place-self: center;
+  color: rgb(81, 59, 54);
   cursor: pointer;
-  width: fit-content;
-  font-weight: 500;
+  padding: 1vh 1.5vw;
+  border-radius: 0.5rem;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.MenuItem:hover {
+  background-color: rgba(54, 38, 28, 0.34);
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+.Button {
+  background-color: rgb(81, 59, 54);
+  color: rgb(238, 215, 189);
+  border: none;
+  padding: 0 1.5vw;
+  border-radius: 0.5rem;
+  height: 2.5rem;
+  place-self: center;
+  cursor: pointer;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
-  }
-
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
-  }
+.SecondButton {
+  color: rgb(81, 59, 54);
+  background-color: rgb(238, 215, 189);
+  border: 1px solid rgb(81, 59, 54);
+  padding: 0 1.5vw;
+  border-radius: 0.5rem;
+  height: 2.5rem;
+  place-self: center;
+  cursor: pointer;
 }
 
-@media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
-  }
-
-  .intro {
-    gap: 16px;
-  }
-
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
-  }
+.MainSection {
+  display: flex;
+  margin: 0 10vw;
+  place-self: center;
 }
 
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
-  }
-
-  .page {
-    --background: #000;
-    --foreground: #000;
-
-    --text-primary: #ededed;
-    --text-secondary: #999;
-
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
-  }
+.TextSection {
+  display: flex;
+  flex-direction: column;
 }
 
-.code {
-  font-family: var(--font-geist-mono);
-  font-size: 0.9em;
-  background: color-mix(in srgb, currentColor 8%, transparent);
-  padding: 0.1em 0.4em;
-  border-radius: 6px;
+.MainText {
+  color: rgb(81, 59, 54);
+  font-size: 4rem;
+  width: 50vw;
+  margin: 0;
+}
+
+.CoffeeImage {
+  height: 50vh;
+  filter:
+    drop-shadow(-30px 40px 5px rgba(54, 38, 28, 0.34))
+    drop-shadow(-650px 750px 25px rgba(54, 38, 28, 0.22));
+    user-select: none;
+  pointer-events: none;
+}
+
+.SubText {
+  color: rgb(81, 59, 54);
+  font-size: larger;
+  width: 40vw;
+}
+
+.ButtonsParent {
+  display: flex;
+  gap: 1rem;
 }
